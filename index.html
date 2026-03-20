@@ -1,22 +1,32 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Cipher Tool</title>
+    <title>Caesar Cipher Tool</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h2>Caesar Cipher Tool</h2>
+<div class="container">
+    <h1>🔐 Caesar Cipher Tool</h1>
+    <p class="info">Enter text and shift value to encrypt or decrypt</p>
 
-<textarea id="text" placeholder="Enter text"></textarea><br>
+    <textarea id="text" placeholder="Enter your text here..."></textarea>
 
-<input type="number" id="shift" placeholder="Shift value"><br>
+    <input type="number" id="shift" placeholder="Enter shift value">
 
-<button onclick="encrypt()">Encrypt</button>
-<button onclick="decrypt()">Decrypt</button>
+    <div class="buttons">
+        <button onclick="encrypt()">Encrypt</button>
+        <button onclick="decrypt()">Decrypt</button>
+    </div>
 
-<h3 id="result"></h3>
-<button onclick="copyText()">Copy Result</button>
+    <h3>Result:</h3>
+    <div id="result-box">
+        <span id="result"></span>
+    </div>
+
+    <button class="copy-btn" onclick="copyText()">Copy Result</button>
+</div>
+
 <script src="script.js"></script>
 </body>
 </html>
