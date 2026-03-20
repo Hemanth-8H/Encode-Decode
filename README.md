@@ -29,7 +29,7 @@ Khoor → (shift 3 decrypt) → Hello
 ⚠️ Note: To decrypt correctly, paste the encrypted text back into the input field.
 
 ## 🌍 Live Demo
-(Add your Netlify link here after deployment)
+https://polite-yeot-1531a4.netlify.app/
 
 ## 📂 Project Structure
 cipher-website/
